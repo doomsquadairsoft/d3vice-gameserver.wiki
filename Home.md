@@ -1,1 +1,3 @@
-Welcome to the d3vice-gameserver wiki!
+Please see the parent project for the wiki
+
+https://github.com/doomsquadairsoft/d3vice/wiki
